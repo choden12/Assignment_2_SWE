@@ -5,8 +5,8 @@ import {
   StyleSheet,
   TouchableOpacity,
   Animated,
-  ScrollView,  // ✅ Fixed: Changed 'Scrollview' to 'ScrollView'
-} from 'react-native';  // ✅ Fixed: Added closing bracket
+  ScrollView,  
+} from 'react-native'; 
 
 export default function AnimationDemoScreen({ route }: any) {
   const { tasks } = route.params || { tasks: [] };
